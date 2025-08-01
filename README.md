@@ -6,10 +6,10 @@ I build scalable backend systems and AI-powered applications by combining strong
 ---
 
 ## 🛠 Tech Stack & Skills  
-- **Backend:** Node.js, Express, NestJS, TypeScript, REST APIs, Kafka, Docker  
-- **AI & LLM:** RAG (Retrieval-Augmented Generation), LangChain, OpenAI API  
+- **Backend:** Node.js, Express, NestJS, TypeScript, REST APIs, Kafka, Docker, AWS
+- **AI & LLM:** RAG, LangChain, LLM, Agents  
 - **Frontend:** React (MERN)  
-- **Database:** MongoDB, Mongoose  
+- **Database:** MongoDB, Prosgres SQL
 - **Others:** Git, GitHub Actions, Cloud Basics (AWS)  
 
 ---
@@ -17,6 +17,6 @@ I build scalable backend systems and AI-powered applications by combining strong
 ## 🤖 AI & Backend Focus  
 - 🔥 Building AI-driven apps using **LangChain + LLMs**  
 - ⚙️ Designing scalable **backend APIs** and microservices  
-- 🌱 Learning: **Advanced NestJS, Kafka streaming & AWS Cloud**  
+- 🌱 Learning: **Advanced Agent building , Kafka streaming & AWS Cloud**  
 
 ---
