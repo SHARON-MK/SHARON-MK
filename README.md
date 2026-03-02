@@ -1,22 +1,55 @@
-# 👋 Hi, I'm Sharon  
-🚀 **Backend & AI Developer** | MERN | RAG | LLM | LangChain | Kafka | Docker
+# 👋 Hi, I'm Sharon
 
-I build scalable backend systems and AI-powered applications by combining strong backend engineering with emerging AI/LLM technologies. Passionate about creating high-performance APIs and integrating AI to solve real-world problems.
+🚀 AI Systems & LLM Backend Engineer  
+Building scalable AI architectures, production-ready agent systems, and high-performance backend infrastructures.
 
----
-
-## 🛠 Tech Stack & Skills  
-- **Backend:** Node.js, Express, NestJS, TypeScript, REST APIs, Kafka, Docker, AWS
-- **AI & LLM:** RAG, LangChain, LLM, Agents  
-- **Frontend:** React (MERN)  
-- **Database:** MongoDB, Prosgres SQL
-- **Others:** Git, GitHub Actions, Cloud Basics (AWS)  
+I specialize in designing and engineering robust AI-powered systems — from Retrieval-Augmented Generation (RAG) pipelines to advanced LLM orchestration and distributed backend architectures.
 
 ---
 
-## 🤖 AI & Backend Focus  
-- 🔥 Building AI-driven apps using **LangChain + LLMs**  
-- ⚙️ Designing scalable **backend APIs** and microservices  
-- 🌱 Learning: **Advanced Agent building , Kafka streaming & AWS Cloud**  
+## 🧠 AI & Systems Focus
+
+- 🤖 Designing AI Agent Architectures (tool-calling, multi-agent workflows, orchestration)
+- 🔎 Building Production-Grade RAG Pipelines (vector search, hybrid retrieval, reranking)
+- ⚡ LLM Infrastructure (vLLM, inference optimization, prompt engineering)
+- 🏗️ Scalable Backend Systems for AI applications
+- 🔬 Experimenting with fine-tuning strategies & model optimization
+
+I focus on understanding systems at a fundamental level — because once the core mechanics are clear, you can build anything on top of them.
+
+---
+
+## 🛠️ Tech Stack
+
+### 🔹 AI & LLM
+Python • LangChain • LLM APIs • RAG • Agents • Vector Databases • Embeddings • vLLM • Prompt Engineering
+
+### 🔹 Backend & Architecture
+Node.js • NestJS • Express • TypeScript • REST APIs • Kafka • Docker • AWS • Microservices
+
+### 🔹 Database & Infrastructure
+MongoDB • PostgreSQL • Cloud Basics (AWS) • GitHub Actions
+
+### 🔹 Frontend
+React (MERN) – Building UI layers for AI-powered applications
+
+---
+
+## 🎯 What I Build
+
+- AI-powered backend systems
+- Agent-driven automation workflows
+- Scalable APIs for LLM-based products
+- Full-stack AI applications
+- Clean, understandable educational AI implementations
+
+---
+
+## 🌱 Currently Exploring
+
+- Advanced Agent Orchestration
+- Streaming LLM systems
+- High-performance inference optimization
+- Distributed AI architectures
 
 ---
